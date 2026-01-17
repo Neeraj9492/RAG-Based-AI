@@ -1,0 +1,6 @@
+Hera are the videos,text,title start and end time that are relevant to the query:
+         {"title":{"8":" Ek Deewane Ki Deewaniyat # Harshvardhan Sonam  Vishal ,KaushikGuddu,Kunaal.mp3","22":" Ek Deewane Ki Deewaniyat # Harshvardhan Sonam  Vishal ,KaushikGuddu,Kunaal.mp3","53":" Batti Gul Meter Chalu  Atif # Aslam  Shahid K Shraddha K  Nusrat Saab']_1080.mp4.mp3"},"number":{"8":"DEEWANIYAT Title Track ","22":"DEEWANIYAT Title Track ","53":"Dekhte Dekhte Full Song  "},"text":{"8":" I have written it on my heart","22":" I have written it on my heart","53":" I have written it on my heart"},"start":{"8":73.0,"22":188.0,"53":188.0},"end":{"8":76.0,"22":191.0,"53":191.0}}
+---------------------------------------------------
+what is the song about
+user can ask any question related to the above videos and their content.If the answer is not found in the videos,
+respond with "I don't know". Be concise with your answers.
